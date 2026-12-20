@@ -1,2 +1,9 @@
 ## To create a network (default bridge)
 docker network create my-network
+
+## Short Demo
+docker network create my-network
+
+docker run --network my-network --name container1 -d \ alpine sleep 1800
+
+docker run --network my-network --name container2 -d alpine sleep 1800
