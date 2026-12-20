@@ -7,3 +7,5 @@ docker network create my-network
 docker run --network my-network --name container1 -d \ alpine sleep 1800
 
 docker run --network my-network --name container2 -d alpine sleep 1800
+
+docker exec -it container2 ping container1
