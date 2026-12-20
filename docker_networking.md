@@ -9,3 +9,7 @@ docker run --network my-network --name container1 -d \ alpine sleep 1800
 docker run --network my-network --name container2 -d alpine sleep 1800
 
 docker exec -it container2 ping container1
+
+## To make host network
+
+docker run --network host -d nginx
