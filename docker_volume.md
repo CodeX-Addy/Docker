@@ -11,3 +11,8 @@ docker volume inspect my-data
 ## Removing
 
 docker volume rm my-data
+
+## Prune all unused volumes
+
+docker volume prune
+
